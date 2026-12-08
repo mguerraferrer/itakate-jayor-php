@@ -29,7 +29,7 @@
                                 </h4>
                                 <div data-aos="fade-up" data-aos-delay="300" data-aos-duration="1000">
                                     <p class="mt-5 mb-0">
-                                        Para conocer el estatus de tu pedido, comunícate al <b>55 4084 5298</b> y selecciona la Opción 1.
+                                        Para conocer el estatus de tu pedido, comunícate al <b>55 7858 0515</b> y selecciona la Opción 1.
                                     </p>
                                     <p class="mb-0">
                                         Nuestro equipo te brindará la información actualizada de tu entrega.
