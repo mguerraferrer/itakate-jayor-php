@@ -49,7 +49,7 @@
                                     <h4>Rastree su Envío</h4>
                                     <div class="d-md-flex align-items-md-end">
                                         <div class="col-12 col-md-6 me-md-3 pb-5 pb-md-0">
-                                            <a class="btn btn-jy-ocean w-100" href="https://walink.co/brsgb9" target="_blank">
+                                            <a class="btn btn-jy-ocean w-100" href="https://wa.link/ypkd0c" target="_blank">
                                                 Escribe ahora
                                             </a>
                                         </div>
